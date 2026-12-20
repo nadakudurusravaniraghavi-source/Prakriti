@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prakriti - Eco Dashboard | InAmigos</title><link rel="stylesheet" href="style.css"></head><body><header><h1>🌍 Prakriti</h1><p>Measure your footprint. Plant to balance it.</p></header>
+<div class="wrap">
+<div class="box"><h3>Carbon footprint estimate</h3>
+<label>Daily travel: <b id="kv">10</b> km</label><input id="km" type="range" min="0" max="100" value="10">
+<label>Travel by</label><select id="md"><option value="0.07">Motorbike</option><option value="0.17">Car</option><option value="0.05">Bus</option><option value="0.03">Train</option><option value="0">Walk / Cycle</option></select>
+<label>Electricity: <b id="ev">150</b> units/month</label><input id="el" type="range" min="0" max="600" step="10" value="150">
+<label>Non-veg meals per week: <b id="mv">3</b></label><input id="mt" type="range" min="0" max="21" value="3">
+<div class="ring" id="rg"><div><span><b id="tr">0</b><br>trees needed<br>per year</span></div></div>
+<p id="res" style="text-align:center"></p><ul id="tips"></ul><small>Rough estimate using approximate average emission factors. Not a certified measurement.</small></div>
+<div class="box"><h3>🌳 Plantation tracker</h3><input id="sp" type="text" placeholder="Sapling (neem, mango, banyan...)"><br><br><input id="pl" type="text" placeholder="Place planted"><button id="add">Plant & log</button>
+<p>Planted: <b id="cnt">0</b> / 100 (goal)</p><div id="lst"></div></div>
+</div><script src="script.js"></script></body></html>
